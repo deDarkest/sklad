@@ -40,6 +40,8 @@ export const GET = async (req: NextRequest) => {
                 ? 'Импульс'
                 : excel.for == 'КЗ 2026'
                 ? 'КЗ'
+                : excel.for == 'Квантум 2027'
+                ? 'Квантум'
                 : excel.for,
             orderNum: stringForQR.orderNum,
             numBox: `${stringForQR.numBox} из ${countBoxes}`

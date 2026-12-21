@@ -139,6 +139,8 @@ export const GET = async (request: Request) => {
             ? 'Импульс'
             : excel.for == 'КЗ 2026'
             ? 'КЗ'
+            : excel.for == 'Квантум 2027'
+            ? 'Квантум'
             : excel.for) as string
         );
 
